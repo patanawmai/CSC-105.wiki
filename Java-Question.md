@@ -1,5 +1,5 @@
 1. Why is Java called the “Platform Independent Programming Language”?
-* Java Virtual Machine ( JVM ) is running on the operating system that works as a layer between class and operating system. So Java program can run any operating system if JVM is installed on that.
+* Java Virtual Machine ( JVM )  is program that interpret Java byte code into machine code. So if you compile a program into byte code, it can be run on any machine with JVM installed. 
 2. What is the difference between JDK and JRE?
 * Java Runtime Environment (JRE) is basically the Java Virtual Machine where your Java programs run on but Java Development Kit (JDK) is the full featured for Java, including , JavaDoc, and the compilers and tools to create and compile programs.
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
